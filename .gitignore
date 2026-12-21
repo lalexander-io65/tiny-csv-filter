@@ -1,0 +1,11 @@
+# lalexander-io65 local ignores (fba60c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.ruff_cache/
