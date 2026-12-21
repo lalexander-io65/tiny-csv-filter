@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-csv-filter"
+version = "0.5.6"
+description = "Lightweight Python CLI utility (fba60c) for csv filter with clean stdout formatting."
+authors = [{ name = "lalexander-io65" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
